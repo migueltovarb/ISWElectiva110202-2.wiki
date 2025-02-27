@@ -29,3 +29,5 @@
 [RF15: Gestión de grupos de acceso.](https://github.com/migueltovarb/ISWElectiva110202-2/issues/15)
 
 [RF16: Acceso con reconocimiento biométrico.](https://github.com/migueltovarb/ISWElectiva110202-2/issues/16)
+
+[RF17: Panel para personal de seguridad](https://github.com/migueltovarb/ISWElectiva110202-2/issues/17)
