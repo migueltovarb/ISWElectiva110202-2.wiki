@@ -345,3 +345,148 @@ HU018: Acceso Diferenciado por Horario
 <td>Juan José Burbano</td>
 </tr>
 </table>
+
+HU019: Gestión de Visitantes con Citas Programadas (citofonía)
+
+<table border="1">
+<tr>
+<th>IDENTIFICADOR</th>
+<td>HU019</td>
+</tr>
+<tr>
+<th>Nombre</th>
+<td>Gestión de Visitantes con Citas Programadas (citofonía)</td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td>Como usuario invitado, quiero poder sacar cita con anticipación, para agilizar mi ingreso al edificio y mejorar la experiencia de visita.</td>
+</tr>
+<tr>
+<th>Criterios de aceptación</th>
+<td>
+<ul>
+<li>El sistema permitirá registrar citas de visitantes con anticipación, ingresando sus datos personales, la persona a la que visitarán, la fecha,  hora de la cita, la hora de salida, motivo de visita, y nombre de la empresa de origen.</li>
+<li>Se le dará una invitación al visitante con un código QR o PIN único para agilizar su ingreso.</li>
+<li>El usuario podrá ver las puertas autorizadas con su hora de acceso y salida.</li>
+<li>El sistema generará un pase de acceso temporal para el visitante, utilizando la información de la cita programada.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<th>Mockups</th>
+<td></td>
+</tr>
+<tr>
+<th>Autor</th>
+<td>Juan José Burbano</td>
+</tr>
+</table>
+
+HU020: Alertas de Puertas Forzadas
+
+<table border="1">
+<tr>
+<th>IDENTIFICADOR</th>
+<td>HU020</td>
+</tr>
+<tr>
+<th>Nombre</th>
+<td>Alertas de Puertas Forzadas</td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td>Como administrador del sistema y personal de seguridad, quiero recibir alertas en tiempo real cuando se detecte que una puerta ha sido forzada, para tomar acciones inmediatas y prevenir robos o intrusiones.</td>
+</tr>
+<tr>
+<th>Criterios de aceptación</th>
+<td>
+<ul>
+<li>El sistema detectará cuando una puerta ha sido forzada (abierta sin autorización, golpeada, etc.).</li>
+<li>Se enviará una alerta al administrador de manera inmediata por correo electrónico, SMS o notificación push.</li>
+<li>La alerta incluirá información detallada sobre la puerta forzada, como su ubicación y hora del incidente.</li>
+<li>El evento quedará registrado en el sistema, permitiendo su análisis y seguimiento.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<th>Mockups</th>
+<td></td>
+</tr>
+<tr>
+<th>Autor</th>
+<td>Juan José Burbano</td>
+</tr>
+</table>
+
+HU021: Bloqueo de Acceso por Intento Fallido
+
+<table border="1">
+<tr>
+<th>IDENTIFICADOR</th>
+<td>HU021</td>
+</tr>
+<tr>
+<th>Nombre</th>
+<td>Bloqueo de Acceso por Intento Fallido</td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td>Como administrador, personal de seguridad o usuario invitado, quiero que mi acceso sea bloqueado temporalmente si ingreso incorrectamente mi contraseña o código PIN varias veces, para proteger mi cuenta y la integridad del edificio de accesos no autorizados.</td>
+</tr>
+<tr>
+<th>Criterios de aceptación</th>
+<td>
+<ul>
+<li>El sistema bloqueará temporalmente el acceso de un usuario si ingresa incorrectamente su contraseña o código PIN un número determinado de veces.</li>
+<li>El usuario, el administrador y el personal de seguridad recibirán un mensaje indicando que ha habido un evento inusual en una puerta y que dicha puerta ha sido bloqueada y el tiempo que deberá esperar para volver a intentarlo.</li>
+<li>En dado caso de que se trate de una cuenta, el usuario primeramente se bloqueará por 5 minutos, luego le dará otros tres intentos, si vuelve a fallar en esos tres intentos, se bloqueará la cuenta por 10 minutos y así sucesivamente.</li>
+<li>El sistema registrará todos los intentos de acceso fallidos.</li>
+<li>El administrador podrá desbloquear el acceso de un usuario manualmente en caso de ser necesario.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<th>Mockups</th>
+<td></td>
+</tr>
+<tr>
+<th>Autor</th>
+<td>Juan José Burbano</td>
+</tr>
+</table>
+
+HU022: Gestión de Grupos de Acceso
+
+<table border="1">
+<tr>
+<th>IDENTIFICADOR</th>
+<td>HU022</td>
+</tr>
+<tr>
+<th>Nombre</th>
+<td>Gestión de Grupos de Acceso</td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td>Como administrador del sistema, quiero poder crear grupos de acceso para usuarios con permisos similares, para simplificar la gestión de permisos y facilitar la asignación de acceso a áreas específicas.</td>
+</tr>
+<tr>
+<th>Criterios de aceptación</th>
+<td>
+<ul>
+<li>El sistema permitirá crear grupos de acceso y asignarles permisos específicos.</li>
+<li>Se podrán agregar usuarios a los grupos de acceso.</li>
+<li>Los usuarios heredarán los permisos del grupo al que pertenecen.</li>
+<li>El administrador podrá modificar los permisos de un grupo y los cambios se aplicarán a todos los usuarios que pertenecen a él.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<th>Mockups</th>
+<td></td>
+</tr>
+<tr>
+<th>Autor</th>
+<td>Juan José Burbano</td>
+</tr>
+</table>
