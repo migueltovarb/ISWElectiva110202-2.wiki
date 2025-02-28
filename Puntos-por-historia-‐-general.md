@@ -1,0 +1,174 @@
+<table>
+  <thead>
+    <tr>
+      <th>HU</th>
+      <th>Historia</th>
+      <th>PU</th>
+      <th>Prioridad</th>
+      <th>Sprint</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HU1</td>
+      <td>Inicio de S</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>HU2</td>
+      <td>Asignación</td>
+      <td>2</td>
+      <td>2</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>HU3</td>
+      <td>Registro de</td>
+      <td>3</td>
+      <td>3</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>HU4</td>
+      <td>Gestión de</td>
+      <td>5</td>
+      <td>4</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>HU5</td>
+      <td>Acceso de</td>
+      <td>8</td>
+      <td>5</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>HU6</td>
+      <td>Gestión de</td>
+      <td>13</td>
+      <td>6</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>HU7</td>
+      <td>Monitorec</td>
+      <td>21</td>
+      <td>1</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>HU8</td>
+      <td>Exportación</td>
+      <td>1</td>
+      <td>2</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>HU9</td>
+      <td>Gestión de A</td>
+      <td>2</td>
+      <td>3</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>HU10</td>
+      <td>Panel de A</td>
+      <td>3</td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>HU11</td>
+      <td>Configuración</td>
+      <td>5</td>
+      <td>5</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>HU12</td>
+      <td>Configuración</td>
+      <td>8</td>
+      <td>6</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>HU13</td>
+      <td>Integración</td>
+      <td>13</td>
+      <td>1</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>HU14</td>
+      <td>Acceso de</td>
+      <td>21</td>
+      <td>2</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>HU15</td>
+      <td>Personalización</td>
+      <td>1</td>
+      <td>3</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>HU16</td>
+      <td>Acceso a Á</td>
+      <td>2</td>
+      <td>4</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>HU17</td>
+      <td>Monitorec</td>
+      <td>3</td>
+      <td>5</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>HU18</td>
+      <td>Acceso Dif</td>
+      <td>5</td>
+      <td>6</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>HU19</td>
+      <td>Gestión de</td>
+      <td>8</td>
+      <td>1</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>HU20</td>
+      <td>Alertas de</td>
+      <td>13</td>
+      <td>2</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>HU21</td>
+      <td>Bloqueo d</td>
+      <td>21</td>
+      <td>3</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>HU22</td>
+      <td>Gestión de</td>
+      <td>1</td>
+      <td>4</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>HU23</td>
+      <td>Acceso co</td>
+      <td>2</td>
+      <td>5</td>
+      <td>2</td>
+    </tr>
+  </tbody>
+</table>
