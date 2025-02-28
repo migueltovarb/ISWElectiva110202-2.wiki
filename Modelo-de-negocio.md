@@ -1,1 +1,1 @@
-asd
+![Modelo de negocio](https://github.com/SweetArctic/Mockups/blob/main/modelo-de-negocio.png)
