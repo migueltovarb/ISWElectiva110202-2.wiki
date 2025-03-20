@@ -34,10 +34,10 @@
 
 [RF18: Configuración de permisos](https://github.com/migueltovarb/ISWElectiva110202-2/issues/20)
 
-[RF19: [Bloqueo y desbloqueo de puertas](https://github.com/migueltovarb/ISWElectiva110202-2/issues/21)
+[RF19: Bloqueo y desbloqueo de puertas](https://github.com/migueltovarb/ISWElectiva110202-2/issues/21)
 
 [RF20: Modificación de métodos de acceso](https://github.com/migueltovarb/ISWElectiva110202-2/issues/22)
 
-[Registro de evento de alarmas](https://github.com/migueltovarb/ISWElectiva110202-2/issues/23)
+[RF21: Registro de evento de alarmas](https://github.com/migueltovarb/ISWElectiva110202-2/issues/23)
 
 
