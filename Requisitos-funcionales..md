@@ -1,10 +1,10 @@
 [RF1: Inicio de sesión para administrador y personal.](https://github.com/migueltovarb/ISWElectiva110202-2/issues/1) 
 
-[RF2: Gestión de Roles y Permisos](https://github.com/migueltovarb/ISWElectiva110202-2/issues/2)
+[RF2: Asignación de roles](https://github.com/migueltovarb/ISWElectiva110202-2/issues/2)
 
 [RF3: Registro y gestión de invitados.](https://github.com/migueltovarb/ISWElectiva110202-2/issues/3)
 
-[RF4: Gestión de puertas.](https://github.com/migueltovarb/ISWElectiva110202-2/issues/4)
+[RF4: Administración de puertas.](https://github.com/migueltovarb/ISWElectiva110202-2/issues/4)
 
 [RF5: Acceso de invitados al panel.](https://github.com/migueltovarb/ISWElectiva110202-2/issues/5)
 
@@ -31,3 +31,13 @@
 [RF16: Acceso con reconocimiento biométrico.](https://github.com/migueltovarb/ISWElectiva110202-2/issues/16)
 
 [RF17: Panel para personal de seguridad](https://github.com/migueltovarb/ISWElectiva110202-2/issues/17)
+
+[RF18: Configuración de permisos](https://github.com/migueltovarb/ISWElectiva110202-2/issues/20)
+
+[RF19: [Bloqueo y desbloqueo de puertas](https://github.com/migueltovarb/ISWElectiva110202-2/issues/21)
+
+[RF20: Modificación de métodos de acceso](https://github.com/migueltovarb/ISWElectiva110202-2/issues/22)
+
+[Registro de evento de alarmas](https://github.com/migueltovarb/ISWElectiva110202-2/issues/23)
+
+
