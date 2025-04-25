@@ -9,6 +9,7 @@
 
 <h1>Diagrama de desarrollo</h1>
 <br><br><br>
+
 ![Diagrama de desarrollo](https://github.com/user-attachments/assets/d3a2f578-799d-4370-b0a0-9ccd90838fc6)
 
 <br><br><br>
