@@ -7,10 +7,10 @@
 
 ![Diagrama de contexto](https://github.com/user-attachments/assets/50a0a9d2-819c-4099-b1c3-9887883b7828)
 
-<h1>Vista de desarrollo 2</h1>
+<!-- <h1>Flujo de trabajo</h1>
 <br><br><br>
 
-![Diagrama de desarrollo](https://github.com/user-attachments/assets/c629d808-5289-4876-8c64-f73b2272b6f0)
+![Diagrama de desarrollo](https://github.com/user-attachments/assets/c629d808-5289-4876-8c64-f73b2272b6f0) -->
 
 
 <br><br><br>
