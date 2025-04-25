@@ -10,7 +10,8 @@
 <h1>Diagrama de desarrollo</h1>
 <br><br><br>
 
-![Diagrama de desarrollo](https://github.com/user-attachments/assets/e24fea2e-28c9-4baf-b014-aa4a23868c26)
+![Diagrama de desarrollo](https://github.com/user-attachments/assets/c629d808-5289-4876-8c64-f73b2272b6f0)
+
 
 <br><br><br>
 <h1>Diagrama de despliegue:</h1>
