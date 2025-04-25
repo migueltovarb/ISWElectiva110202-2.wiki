@@ -1,7 +1,7 @@
 <h1>Diagrama de clases:</h1>
 
-![diagrama de clases](https://github.com/user-attachments/assets/d4f99d20-ae24-4e6b-9a06-7fd1a9d0b1e0)
-
+<-- ![diagrama de clases](https://github.com/user-attachments/assets/d4f99d20-ae24-4e6b-9a06-7fd1a9d0b1e0) -->
+![Diagrama de desarrollo](https://github.com/user-attachments/assets/d3a2f578-799d-4370-b0a0-9ccd90838fc6)
 <br><br><br>
 <h1>Diagrama de contexto:</h1>
 
@@ -10,7 +10,7 @@
 <h1>Diagrama de desarrollo</h1>
 <br><br><br>
 
-![Diagrama de desarrollo](https://github.com/user-attachments/assets/d3a2f578-799d-4370-b0a0-9ccd90838fc6)
+---
 
 <br><br><br>
 <h1>Diagrama de despliegue:</h1>
