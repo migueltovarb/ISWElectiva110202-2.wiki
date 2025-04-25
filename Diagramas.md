@@ -7,10 +7,9 @@
 
 ![Diagrama de contexto](https://github.com/user-attachments/assets/50a0a9d2-819c-4099-b1c3-9887883b7828)
 
+<h1>Diagrama de desarrollo</h1>
 <br><br><br>
 ![Diagrama de desarrollo](https://github.com/user-attachments/assets/d3a2f578-799d-4370-b0a0-9ccd90838fc6)
-
-<h1>Diagrama de desarrollo</h1>
 
 <br><br><br>
 <h1>Diagrama de despliegue:</h1>
