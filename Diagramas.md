@@ -10,7 +10,7 @@
 <h1>Diagrama de desarrollo</h1>
 <br><br><br>
 
----
+![Diagrama de desarrollo](https://github.com/user-attachments/assets/e24fea2e-28c9-4baf-b014-aa4a23868c26)
 
 <br><br><br>
 <h1>Diagrama de despliegue:</h1>
