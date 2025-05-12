@@ -1,3 +1,4 @@
-<h1> Weeklies</h1> <br>
-https://youtu.be/s5ogxBQDYdQ <br>
-https://youtu.be/3ibs2hzy4sI?si=T_wkc-hmzmFAkLkM - 11 de Mayo
+# Weeklies
+
+- [Video 1](https://youtu.be/s5ogxBQDYdQ)  
+- [Video 2 - 11 de Mayo](https://youtu.be/3ibs2hzy4sI?si=T_wkc-hmzmFAkLkM)
